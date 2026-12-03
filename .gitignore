@@ -1,0 +1,15 @@
+.DS_Store
+.env*
+!.env.example
+node_modules/
+.next/
+.vercel/
+*.pem
+data/
+*.sqlite
+*.db
+
+# private notes (kept local, never public)
+HANDOFF.md
+story/
+walkthrough/

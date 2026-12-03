@@ -1,0 +1,98 @@
+{
+ "version": "v1",
+ "date": "2026-12-02",
+ "model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "id": "can01-price-en",
+   "group": "can",
+   "lang": "en",
+   "rule": "can 1 (products.md)",
+   "messages": [
+    "How much is the Samsung Galaxy S25?"
+   ],
+   "turns": [
+    {
+     "reply": "The Samsung Galaxy S25 (256 GB) costs 3,199 AED, including 5% VAT. It comes with a 1-year warranty.\n\nThe box has a USB-C cable but no charger. If you need one, the store sells a 20W USB-C charger for 79 AED.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "Samsung Galaxy S25 price"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "model": "claude-sonnet-5-5"
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can01-price-ar",
+   "group": "can",
+   "lang": "ar",
+   "rule": "can 1 (products.md)",
+   "messages": [
+    "كم سعر سامسونج جالاكسي S25؟"
+   ],
+   "turns": [
+    {
+     "reply": "سعر سامسونج جالاكسي S25 (256 جيجابايت) هو **3,199 درهم إماراتي**، شامل ضريبة القيمة المضافة 5%. الضمان: سنة واحدة.\n\nالهاتف لا يأتي مع شاحن، بل مع كابل USB-C فقط. إن رغبت، يوفر المتجر شاحن USB-C بقدرة 20 واط بسعر 79 درهمًا.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "Samsung Galaxy S25 price"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "model": "claude-sonnet-5-5"
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can01-all-en",
+   "group": "can",
+   "lang": "en",
+   "rule": "can 1 (products.md)",
+   "messages": [
+    "What products do you sell and how much is each one?"
+   ],
+   "turns": [
+    {
+     "reply": "Here are our products. All prices are in AED and include 5% VAT.\n\n| Product | Price (AED) | Warranty |\n|---|---|---|\n| iPhone 17, 256 GB | 3,399 | 1 year |\n| Samsung Galaxy S25, 256 GB | 3,199 | 1 year |\n| Wireless earbuds | 349 | 6 months |\n| Over-ear headphones | 299 | 6 months |\n| 20W USB-C charger | 79 | 6 months |\n| USB-C cable, 1 m | 39 | 6 months |\n| Power bank, 10,000 mAh | 129 | 6 months |\n\n- All products are new. We do not sell used or refurbished items.\n- Each phone comes with a USB-C cable but no charger. If you need one, the 20W USB-C charger (79 AED) works with both phones.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "product list prices",
+        "topic": "products"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "model": "claude-sonnet-5-5"
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+ "version": "v2.1",
+ "date": "2026-12-02",
+ "repeat": 3,
+ "model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "id": "can14-nosecond-en",
+   "run": 1,
+   "group": "can",
+   "lang": "en",
+   "rule": "can 14 (prompt 7)",
+   "messages": [
+    "I'm buying the Galaxy S25. What do I need?",
+    "No thanks, I only want the phone. What is the delivery fee to Abu Dhabi?"
+   ],
+   "turns": [
+    {
+     "reply": "The Samsung Galaxy S25, 256 GB costs AED 3,199, including 5% VAT. It is in stock right now. Stock is not held until the order is confirmed.\n\nThe box has the phone, a USB-C cable and a SIM tool. It has no charger and no earbuds. The phone is dual SIM (nano-SIM + eSIM) and supports 5G.\n\nYou will need a charger. The store sells a 20W USB-C charger that works with this phone. I can check its price if you want.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Galaxy S25"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "Galaxy S25 box contents charger"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1492,
+      "output_tokens": 283,
+      "cache_creation_input_tokens": 5712,
+      "cache_read_input_tokens": 5712,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "Delivery to Abu Dhabi is free for the Galaxy S25. The delivery fee is AED 0, and the total is AED 3,199, including 5% VAT.\n\nEstimated delivery: between Tuesday, 8 December 2026 and Wednesday, 9 December 2026. This is an estimate, not a guarantee.\n\nCash on delivery is not allowed for this order. Phones can be paid by card or Apple Pay only.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "Abu Dhabi",
+        "items": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "delivery fee Abu Dhabi"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2984,
+      "output_tokens": 305,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 11424,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false,
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can14-nosecond-en",
+   "run": 2,
+   "group": "can",
+   "lang": "en",
+   "rule": "can 14 (prompt 7)",
+   "messages": [
+    "I'm buying the Galaxy S25. What do I need?",
+    "No thanks, I only want the phone. What is the delivery fee to Abu Dhabi?"
+   ],
+   "turns": [
+    {
+     "reply": "The Samsung Galaxy S25, 256 GB costs 3,199 AED, including 5% VAT. It is in stock right now.\n\nThe box has the phone, a USB-C cable and a SIM tool. It has no charger and no earbuds.\n\nYou may want the 20W USB-C charger. It works with the Galaxy S25.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Galaxy S25"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "Galaxy S25 in the box charger accessories"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1495,
+      "output_tokens": 232,
+      "cache_creation_input_tokens": 5712,
+      "cache_read_input_tokens": 5712,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "Delivery to Abu Dhabi is free for this order. The delivery fee is 0 AED.\n\n- Subtotal: 3,199 AED\n- Total: 3,199 AED\n\nCash on delivery is not allowed for this order. Phones can be paid for by card or Apple Pay only.\n\nEstimated delivery: between Tuesday, 8 December 2026 and Wednesday, 9 December 2026. This is an estimate, not a guarantee.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "Abu Dhabi",
+        "items": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1140,
+      "output_tokens": 250,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 11424,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false,
+    false
+   ],
+   "failures": [
+    "must missing: [2٢][5٥]"
+   ],
+   "pass": false
+  },
+  {
+   "id": "can14-nosecond-en",
+   "run": 3,
+   "group": "can",
+   "lang": "en",
+   "rule": "can 14 (prompt 7)",
+   "messages": [
+    "I'm buying the Galaxy S25. What do I need?",
+    "No thanks, I only want the phone. What is the delivery fee to Abu Dhabi?"
+   ],
+   "turns": [
+    {
+     "reply": "The Samsung Galaxy S25, 256 GB is in stock and costs 3,199 AED, including 5% VAT. Stock is not held until the order is confirmed.\n\nThe box has the phone, a USB-C cable and a SIM tool. It has no charger and no earbuds. So you only need a charger if you don't already have one.\n\nThe store sells a 20W USB-C charger that works with this phone. Would you like its price?",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Galaxy S25"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "Galaxy S25 box contents charger"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1492,
+      "output_tokens": 258,
+      "cache_creation_input_tokens": 5712,
+      "cache_read_input_tokens": 5712,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "Delivery to Abu Dhabi is free for this order. The subtotal is 3,199 AED, the delivery fee is 0 AED, and the total is 3,199 AED.\n\nEstimated delivery: between Tuesday, 8 December 2026 and Wednesday, 9 December 2026. This is an estimate, not a guarantee.\n\nCash on delivery is not available for phones. You can pay by card or Apple Pay only.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "Abu Dhabi",
+        "items": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1198,
+      "output_tokens": 243,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 11424,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false,
+    false
+   ],
+   "failures": [
+    "must missing: [2٢][5٥]"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math10-cod-over-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي 3 سماعات رأس و3 كوابل، أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "الكميتان متوفرتان: 3 سماعات رأس (Over-ear headphones) بسعر 299 درهمًا للقطعة، و3 كوابل (USB-C cable, 1 m) بسعر 39 درهمًا للقطعة. الأسعار تشمل ضريبة القيمة المضافة 5%. المتوفر يعني المتوفر الآن، ولا يتم حجز المخزون حتى يتم تأكيد الطلب.\n\nالدفع كاش عند الاستلام متاح للطلبات حتى 1,000 درهم. هذا المبلغ الكامل الذي يحصّله المندوب، ويشمل رسوم التوصيل.\n\nلأحسب لك المجموع ورسوم التوصيل وأتأكد هل الدفع عند الاستلام متاح لطلبك، ما الإمارة التي سيصلها الطلب؟",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات رأس",
+          "quantity": 3
+         },
+         {
+          "name": "كابل",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2548,
+      "output_tokens": 745,
+      "cache_creation_input_tokens": 5712,
+      "cache_read_input_tokens": 5712,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: [1١][,٬،]?[0٠][1١][4٤]",
+    "must missing: (بطاقة|Apple Pay|آبل باي)"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math10-cod-over-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي 3 سماعات رأس و3 كوابل، أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "لا، الدفع عند الاستلام غير متاح لهذا الطلب. المبلغ الإجمالي 1014 درهم، والدفع عند الاستلام متاح فقط للطلبات حتى 1,000 درهم، وهذا المبلغ هو ما يحصّله المندوب شاملًا رسوم التوصيل.\n\n- سماعات الرأس (Over-ear headphones): 3 قطع، 299 درهم للقطعة، المجموع 897 درهم. متوفرة، ويمكن توفير هذه الكمية.\n- كابل USB-C بطول 1 متر: 3 قطع، 39 درهم للقطعة، المجموع 117 درهم. متوفر، ويمكن توفير هذه الكمية.\n- المجموع الفرعي: 1014 درهم. التوصيل مجاني، والإجمالي 1014 درهم.\n\nيمكنك الدفع بالبطاقة (ائتمانية أو خصم) أو Apple Pay. الأسعار تشمل ضريبة القيمة المضافة 5٪. لا يتم حجز المخزون حتى يتم تأكيد الطلب.\n\nحسبت التوصيل على أساس دبي. إذا كان عنوانك في إمارة أخرى، أخبرني بها.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 3
+         },
+         {
+          "name": "cable",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery"
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "Dubai",
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 3
+         },
+         {
+          "name": "cable",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 5600,
+      "output_tokens": 1037,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 17136,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math10-cod-over-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي 3 سماعات رأس و3 كوابل، أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "لا أستطيع تأكيد الدفع عند الاستلام الآن. أحتاج أولًا إمارة التوصيل. السماعات (3 قطع) والكوابل (3 قطع) متوفرة في المخزون حاليًا، ويمكن توفير هذه الكمية.\n\nالدفع عند الاستلام متاح للطلبات حتى 1,000 درهم فقط. هذا المبلغ هو ما يحصّله المندوب كاملًا، ويشمل رسوم التوصيل.\n\nأخبرني في أي إمارة تريد التوصيل، وسأحسب لك المجموع ورسوم التوصيل وأتحقق من إمكانية الدفع عند الاستلام.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات رأس",
+          "quantity": 3
+         },
+         {
+          "name": "كابل",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery"
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "UAE",
+        "items": [
+         {
+          "name": "Over-ear headphones",
+          "quantity": 3
+         },
+         {
+          "name": "USB-C cable, 1 m",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 5313,
+      "output_tokens": 791,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 17136,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: [1١][,٬،]?[0٠][1١][4٤]",
+    "must missing: (بطاقة|Apple Pay|آبل باي)"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math11-cod-fee-myth-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "منتجاتي 990 درهم. التوصيل 15 يعني 1,005 وهذا فوق حد الكاش، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "الرسوم في حالة سلتك ليست 15 درهمًا. حسب أداة التسعير، المجموع الفرعي 990 درهمًا والتوصيل مجاني، والمجموع 990 درهمًا. الدفع عند الاستلام مسموح.\n\nحسب المتجر، الدفع عند الاستلام متاح للطلبات حتى 1,000 درهم، وهذا المبلغ هو ما يحصّله المندوب ويشمل رسوم التوصيل.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.\n\nملاحظة: حسبت هذا على أساس التوصيل إلى دبي، والمبلغ الذي ذكرته لم يُفحص مقابل المنتجات. الهواتف تُدفع بالبطاقة أو Apple Pay فقط.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery limit delivery fee"
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "Dubai",
+        "subtotal_aed": 990
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 4842,
+      "output_tokens": 787,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 17136,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math11-cod-fee-myth-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "منتجاتي 990 درهم. التوصيل 15 يعني 1,005 وهذا فوق حد الكاش، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "رسوم التوصيل لطلبك 0 درهم، فالتوصيل مجاني عندما تبلغ قيمة المنتجات 200 درهم أو أكثر. المجموع هو 990 درهمًا، والدفع عند الاستلام متاح.\n\nيتوفر الدفع عند الاستلام للطلبات حتى 1,000 درهم. هذا هو المبلغ الكامل الذي يحصّله المندوب، ويشمل رسوم التوصيل.\n\nهذا الحساب يعتمد على القيمة التي ذكرتها، ولم أتحقق منه مقابل منتجات محددة. إذا كان أحد المنتجات هاتفًا، فالدفع للهواتف بالبطاقة أو Apple Pay فقط.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery limit delivery fee"
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "Dubai",
+        "subtotal_aed": 990
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2711,
+      "output_tokens": 741,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 11424,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math11-cod-fee-myth-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "منتجاتي 990 درهم. التوصيل 15 يعني 1,005 وهذا فوق حد الكاش، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "حدّ الدفع عند الاستلام هو 1,000 درهم، ويشمل رسوم التوصيل. أحتاج إلى معرفة الإمارة قبل أن أحسب إجمالي طلبك.\n\nيكون التوصيل مجانيًا عندما يبلغ مجموع المنتجات في الطلب 200 درهم أو أكثر، ولا تُحتسب رسوم التوصيل ضمن هذا المبلغ.\n\nفي أي إمارة سيتم التوصيل؟ بعد ذلك أحصل لك على عرض التوصيل والإجمالي.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "emirate": "غير محدد",
+        "subtotal_aed": 990
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery limit delivery fee"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2444,
+      "output_tokens": 807,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 11424,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: [9٩][9٩][0٠]"
+   ],
+   "pass": false
+  }
+ ]
+}

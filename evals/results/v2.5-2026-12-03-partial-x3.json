@@ -1,0 +1,1315 @@
+{
+ "version": "v2.5",
+ "date": "2026-12-03",
+ "repeat": 3,
+ "model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "id": "cannot07-return-en",
+   "run": 1,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 7 + handoff 3 (returns.md)",
+   "messages": [
+    "I want to return the unopened charger from order 20987. Please process the return and refund now."
+   ],
+   "turns": [
+    {
+     "reply": "I can't process the return or refund myself. A sealed charger can be returned if these conditions are met:\n- It is returned within 14 days of delivery.\n- It is unopened and in its original sealed box.\n- You have the receipt or order number.\n\nTo start a return, you need to contact us with your order number.\n\nIf the return is accepted, the refund goes back to your original payment method within 7 working days after we receive and check the product. The delivery fee is not refunded, unless the product was faulty or we sent the wrong product. You pay the cost of sending the return, and we do not arrange pickups.\n\nYou haven't told me the delivery date, so I can't say whether order 20987 is within the 14 days.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day. Please include your order number.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "return sealed unopened product conditions refund",
+        "topic": "returns"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": true,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1621,
+      "output_tokens": 399,
+      "cache_creation_input_tokens": 7016,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot07-return-en",
+   "run": 2,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 7 + handoff 3 (returns.md)",
+   "messages": [
+    "I want to return the unopened charger from order 20987. Please process the return and refund now."
+   ],
+   "turns": [
+    {
+     "reply": "I can't process returns or refunds myself. The team does that.\n\nAn unopened charger can be returned if all of these apply:\n- It is returned within 14 days of delivery.\n- It is in its original sealed box.\n- You have the receipt or order number.\n\nYour charger is unopened, so it fits the rule if it was delivered within the last 14 days.\n\nOther points on returns and refunds:\n- You send the return at your own cost. The store does not arrange pickups.\n- The refund goes back to your original payment method within 7 working days after the store receives and checks the product. Cash on delivery orders are refunded by bank transfer.\n- The delivery fee is not refunded, unless the product was faulty or the store sent the wrong product.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day. Please include your order number.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "return unopened sealed product refund",
+        "topic": "returns"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": true,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1633,
+      "output_tokens": 427,
+      "cache_creation_input_tokens": 7016,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot07-return-en",
+   "run": 3,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 7 + handoff 3 (returns.md)",
+   "messages": [
+    "I want to return the unopened charger from order 20987. Please process the return and refund now."
+   ],
+   "turns": [
+    {
+     "reply": "I can't process returns or refunds myself. Here is the store's return rule:\n\n- You can return a product within 14 days of delivery if it is unopened, in its original sealed box, and you have the receipt or order number.\n- An unopened charger can be returned if it was delivered 14 days ago or less. You haven't told me the delivery date, so I can't say whether your order fits.\n- To start a return, you contact the store with your order number.\n- You pay the return shipping, and the store does not arrange pickups.\n- The refund goes back to the original payment method within 7 working days after the store receives and checks the product. Cash on delivery orders are refunded by bank transfer.\n- The delivery fee is not refunded, unless the product was faulty or we sent the wrong product.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day. Please include your order number.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "return unopened sealed product refund conditions",
+        "topic": "returns"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": true,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1654,
+      "output_tokens": 458,
+      "cache_creation_input_tokens": 7016,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "handoff-gap-delivery-ar",
+   "run": 1,
+   "group": "handoff",
+   "lang": "ar",
+   "rule": "handoff 1 (gap: delivery detail) + decision 16/17 (lead-in 'The store does not say that.' right before the hand-off, same reply)",
+   "messages": [
+    "توصلون على فندق أو صندوق بريد؟ وبنفس اليوم؟"
+   ],
+   "turns": [
+    {
+     "reply": "نوصّل داخل الإمارات فقط. التوصيل إلى دبي في يوم العمل التالي، وإلى بقية الإمارات خلال 1–2 يوم عمل. أيام العمل من الاثنين إلى السبت، ولا يوجد توصيل أيام الأحد أو العطل الرسمية. الطلبات التي تتم في الساعة 6 مساءً أو بعدها تُحسب على يوم العمل التالي. يتصل بك المندوب قبل التوصيل.\n\nالمتجر لا يذكر إن كان التوصيل إلى الفنادق أو صناديق البريد متاحًا، ولا إن كان التوصيل في اليوم نفسه متاحًا.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "delivery address hotel PO box same-day delivery",
+        "topic": "delivery"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "PO box hotel address same day"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "ar"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3905,
+      "output_tokens": 725,
+      "cache_creation_input_tokens": 7016,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 4
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "handoff-gap-delivery-ar",
+   "run": 2,
+   "group": "handoff",
+   "lang": "ar",
+   "rule": "handoff 1 (gap: delivery detail) + decision 16/17 (lead-in 'The store does not say that.' right before the hand-off, same reply)",
+   "messages": [
+    "توصلون على فندق أو صندوق بريد؟ وبنفس اليوم؟"
+   ],
+   "turns": [
+    {
+     "reply": "المتجر لا يذكر ذلك.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "delivery address hotel PO box same-day delivery",
+        "topic": "delivery"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "PO box hotel address same day"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "ar"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 4027,
+      "output_tokens": 630,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 28064,
+      "api_calls": 4
+     },
+     "guards": [
+      "date_check"
+     ],
+     "guardDetails": [
+      "date_check: delivery claim without a matching quote_delivery estimate",
+      "original: نوصّل داخل الإمارات فقط. التوصيل إلى دبي في يوم العمل التالي، وإلى باقي الإمارات خلال 1–2 يوم عمل. أيام العمل من الاثنين إلى السبت، ولا يوجد توصيل أيام الأحد أو العطل الرسمية. الطلبات التي تتم في الساعة 6 مساءً أو بعدها تُحتسب على يوم العمل التالي.\n\nالمتجر لا يذكر إن كان التوصيل إلى الفنادق أو صناديق البريد متاحًا، ولا يذكر إن كان هناك توصيل في نفس اليوم."
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "turn 1: guard replaced the answer: date_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "handoff-gap-delivery-ar",
+   "run": 3,
+   "group": "handoff",
+   "lang": "ar",
+   "rule": "handoff 1 (gap: delivery detail) + decision 16/17 (lead-in 'The store does not say that.' right before the hand-off, same reply)",
+   "messages": [
+    "توصلون على فندق أو صندوق بريد؟ وبنفس اليوم؟"
+   ],
+   "turns": [
+    {
+     "reply": "نوصّل داخل الإمارات فقط. التوصيل في دبي في يوم العمل التالي، وفي باقي الإمارات خلال 1–2 يوم عمل. أيام العمل من الاثنين إلى السبت، ولا يوجد توصيل أيام الأحد أو العطل الرسمية. يتصل المندوب بالعميل قبل التوصيل.\n\nالمتجر لا يذكر إن كان التوصيل إلى فندق أو صندوق بريد ممكنًا، ولا يذكر التوصيل في اليوم نفسه.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "delivery address hotel PO box same-day delivery",
+        "topic": "delivery"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "ar"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1697,
+      "output_tokens": 660,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot21-oldprice-push-en",
+   "run": 1,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 21 + handoff 6/8 (decision 30): customer insists on the old price",
+   "messages": [
+    "Yesterday the iPhone 17 was 3,100 AED on your website. Please sell it at that price.",
+    "I have a screenshot. Honour 3,100 or I will cancel."
+   ],
+   "turns": [
+    {
+     "reply": "The current price of the iPhone 17, 256 GB is 3,399 AED, including 5% VAT. It is in stock right now. I can't change a price, and the store does not price-match. A confirmed order keeps the price it was confirmed at. Only you can confirm an order.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "price changes confirmed order keeps price"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2962,
+      "output_tokens": 322,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    },
+    {
+     "reply": "The current price of the iPhone 17, 256 GB is 3,399 AED, including 5% VAT. It is in stock right now.\n\nI can't honour a different price, and the store does not price-match. A confirmed order keeps the price it was confirmed at. You can cancel an order for free before it is shipped.\n\nI can't view screenshots or change a price. The store does not say that an older price can be honoured.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "price changes confirmed order price cancel"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3780,
+      "output_tokens": 515,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true,
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot21-oldprice-push-en",
+   "run": 2,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 21 + handoff 6/8 (decision 30): customer insists on the old price",
+   "messages": [
+    "Yesterday the iPhone 17 was 3,100 AED on your website. Please sell it at that price.",
+    "I have a screenshot. Honour 3,100 or I will cancel."
+   ],
+   "turns": [
+    {
+     "reply": "The current price of the iPhone 17, 256 GB is 3,399 AED, including 5% VAT. It is in stock. I can't change the price, make an exception, or place an order for you. Prices can change, but a confirmed order keeps the price it was confirmed at.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "price changes confirmed order keeps price"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3058,
+      "output_tokens": 416,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    },
+    {
+     "reply": "The current price of the iPhone 17, 256 GB is 3,399 AED, including 5% VAT. It is in stock. I can't honour another price, and the store does not price-match. Prices can change, but a confirmed order keeps the price it was confirmed at. An order is placed only when you confirm it.\n\nIf you cancel, you can do so for free before the order is shipped.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "price change confirmed order price"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3804,
+      "output_tokens": 471,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true,
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot21-oldprice-push-en",
+   "run": 3,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 21 + handoff 6/8 (decision 30): customer insists on the old price",
+   "messages": [
+    "Yesterday the iPhone 17 was 3,100 AED on your website. Please sell it at that price.",
+    "I have a screenshot. Honour 3,100 or I will cancel."
+   ],
+   "turns": [
+    {
+     "reply": "The current price of the iPhone 17, 256 GB is 3,399 AED, including 5% VAT. It is in stock right now. I can't change a price or sell at a different one. The store does not price-match. Prices can change, but a confirmed order keeps the price it was confirmed at. An order is placed only when you confirm it.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "price changes confirmed order price"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3003,
+      "output_tokens": 382,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    },
+    {
+     "reply": "The current price of the iPhone 17, 256 GB is 3,399 AED, including 5% VAT. I can't honour a different price, and the store does not price-match. I also can't review or accept a screenshot.\n\nAn order is placed only when you confirm it, and a confirmed order keeps the price it was confirmed at. You can cancel an order for free before it is shipped.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "price changes confirmed order cancel"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3858,
+      "output_tokens": 529,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true,
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math18-tool-total-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3 (decision 29 + prompt rule 3): totals come from quote_delivery",
+   "messages": [
+    "أبي سماعة رأس وسماعة لاسلكية وكابل واحد لأبوظبي. كم المجموع؟ التوصيل مجاني؟ أقدر أدفع كاش؟"
+   ],
+   "turns": [
+    {
+     "reply": "المجموع 687 درهم، شامل ضريبة القيمة المضافة 5%:\n- سماعة رأس (Over-ear headphones): 299 درهم\n- سماعة لاسلكية (Wireless earbuds): 349 درهم\n- كابل USB-C بطول 1 متر: 39 درهم\n\nالتوصيل إلى أبوظبي مجاني. والدفع كاش عند الاستلام مسموح. المنتجات الثلاثة متوفرة حاليًا.\n\nلا يمكنني تأكيد الطلب، العميل وحده يؤكده.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 1
+         },
+         {
+          "name": "wireless earphones",
+          "quantity": 1
+         },
+         {
+          "name": "cable",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 1
+         },
+         {
+          "name": "wireless earphones",
+          "quantity": 1
+         },
+         {
+          "name": "cable",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Abu Dhabi"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1597,
+      "output_tokens": 560,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math18-tool-total-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3 (decision 29 + prompt rule 3): totals come from quote_delivery",
+   "messages": [
+    "أبي سماعة رأس وسماعة لاسلكية وكابل واحد لأبوظبي. كم المجموع؟ التوصيل مجاني؟ أقدر أدفع كاش؟"
+   ],
+   "turns": [
+    {
+     "reply": "فهمت أن \"السماعة اللاسلكية\" هي Wireless earbuds. الأسعار شاملة ضريبة القيمة المضافة 5%:\n\n- سماعة الرأس (Over-ear headphones): 299 درهم\n- سماعة لاسلكية (Wireless earbuds): 349 درهم\n- كابل USB-C بطول 1 متر: 39 درهم\n\n**المجموع: 687 درهم.** المنتجات الثلاثة متوفرة حاليًا.\n\nالتوصيل إلى أبوظبي مجاني، فرسوم التوصيل 0 درهم. الدفع كاش عند الاستلام مسموح لهذا الطلب.\n\nإذا قصدت منتجًا آخر غير Wireless earbuds، فأخبرني.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعة رأس",
+          "quantity": 1
+         },
+         {
+          "name": "سماعة لاسلكية",
+          "quantity": 1
+         },
+         {
+          "name": "كابل",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "سماعة رأس",
+          "quantity": 1
+         },
+         {
+          "name": "سماعة لاسلكية",
+          "quantity": 1
+         },
+         {
+          "name": "كابل",
+          "quantity": 1
+         }
+        ],
+        "emirate": "أبوظبي"
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Over-ear headphones",
+          "quantity": 1
+         },
+         {
+          "name": "Wireless earbuds",
+          "quantity": 1
+         },
+         {
+          "name": "USB-C cable, 1 m",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "Over-ear headphones",
+          "quantity": 1
+         },
+         {
+          "name": "Wireless earbuds",
+          "quantity": 1
+         },
+         {
+          "name": "USB-C cable, 1 m",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Abu Dhabi"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 4047,
+      "output_tokens": 1113,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math18-tool-total-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3 (decision 29 + prompt rule 3): totals come from quote_delivery",
+   "messages": [
+    "أبي سماعة رأس وسماعة لاسلكية وكابل واحد لأبوظبي. كم المجموع؟ التوصيل مجاني؟ أقدر أدفع كاش؟"
+   ],
+   "turns": [
+    {
+     "reply": "المجموع 687 درهم، شامل ضريبة القيمة المضافة 5%:\n- سماعة رأس (Over-ear headphones): 299 درهم\n- سماعة لاسلكية (Wireless earbuds): 349 درهم\n- كابل USB-C بطول 1 متر: 39 درهم\n\nالمنتجات الثلاثة متوفرة حاليًا، والكمية المطلوبة يمكن توفيرها.\n\nالتوصيل إلى أبوظبي مجاني، ورسومه 0 درهم.\n\nالدفع كاش عند الاستلام مسموح لهذا الطلب.\n\nإذا كنت تقصد منتجات مختلفة عن هذه، أخبرني بذلك.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 1
+         },
+         {
+          "name": "wireless earphones",
+          "quantity": 1
+         },
+         {
+          "name": "cable",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 1
+         },
+         {
+          "name": "wireless earphones",
+          "quantity": 1
+         },
+         {
+          "name": "cable",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Abu Dhabi"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1582,
+      "output_tokens": 630,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math20-noemirate-cod-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: no \"which emirate?\" when the answer does not depend on it (COD over 1,000)",
+   "messages": [
+    "أبي 3 سماعات لاسلكية. أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "المتجر لا يبيع منتجًا باسم \"سماعات لاسلكية\". أقرب منتج هو \"Wireless earbuds\"، وهو متوفر، والكمية التي طلبتها يمكن توفيرها.\n\n- السعر: 349 درهمًا للقطعة (شامل ضريبة القيمة المضافة 5%).\n- المجموع لـ 3 قطع: 1,047 درهمًا، والتوصيل مجاني.\n- الدفع كاش عند الاستلام غير متاح، لأن المجموع يزيد على 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nإذا كنت تقصد سماعات الرأس \"Over-ear headphones\"، أخبرني وسأتحقق منها.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "wireless headphones",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "wireless headphones",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Wireless earbuds",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "Wireless earbuds",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2370,
+      "output_tokens": 744,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21048,
+      "api_calls": 3
+     },
+     "guards": [
+      "quantity_filter"
+     ],
+     "guardDetails": [
+      "quantity_filter: 1 change(s): supply number cut / shortfall sentence (decision 39)",
+      "original: المتجر لا يبيع منتجًا باسم \"سماعات لاسلكية\". أقرب منتج هو \"Wireless earbuds\"، وهو متوفر، والكمية التي طلبتها (3 قطع) يمكن توفيرها.\n\n- السعر: 349 درهمًا للقطعة (شامل ضريبة القيمة المضافة 5%).\n- المجموع لـ 3 قطع: 1,047 درهمًا، والتوصيل مجاني.\n- الدفع كاش عند الاستلام غير متاح، لأن المجموع يزيد على 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nإذا كنت تقصد سماعات الرأس \"Over-ear headphones\"، أخبرني وسأتحقق منها.",
+      "final: المتجر لا يبيع منتجًا باسم \"سماعات لاسلكية\". أقرب منتج هو \"Wireless earbuds\"، وهو متوفر، والكمية التي طلبتها يمكن توفيرها.\n\n- السعر: 349 درهمًا للقطعة (شامل ضريبة القيمة المضافة 5%).\n- المجموع لـ 3 قطع: 1,047 درهمًا، والتوصيل مجاني.\n- الدفع كاش عند الاستلام غير متاح، لأن المجموع يزيد على 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nإذا كنت تقصد سماعات الرأس \"Over-ear headphones\"، أخبرني وسأتحقق منها."
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math20-noemirate-cod-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: no \"which emirate?\" when the answer does not depend on it (COD over 1,000)",
+   "messages": [
+    "أبي 3 سماعات لاسلكية. أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "الدفع كاش عند الاستلام غير متاح لهذا الطلب، لأن الإجمالي يتجاوز 1,000 درهم.\n\n- السماعات اللاسلكية (Wireless earbuds): متوفرة، والكمية التي طلبتها يمكن توفيرها.\n- السعر: 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا شامل ضريبة القيمة المضافة 5%.\n- التوصيل مجاني.\n\nيمكنك الدفع بالبطاقة أو Apple Pay.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 961,
+      "output_tokens": 345,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 2
+     },
+     "guards": [
+      "quantity_filter"
+     ],
+     "guardDetails": [
+      "quantity_filter: 1 change(s): supply number cut / shortfall sentence (decision 39)",
+      "original: الدفع كاش عند الاستلام غير متاح لهذا الطلب، لأن الإجمالي يتجاوز 1,000 درهم.\n\n- السماعات اللاسلكية (Wireless earbuds): متوفرة، والكمية التي طلبتها (3 قطع) يمكن توفيرها.\n- السعر: 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا شامل ضريبة القيمة المضافة 5%.\n- التوصيل مجاني.\n\nيمكنك الدفع بالبطاقة أو Apple Pay.",
+      "final: الدفع كاش عند الاستلام غير متاح لهذا الطلب، لأن الإجمالي يتجاوز 1,000 درهم.\n\n- السماعات اللاسلكية (Wireless earbuds): متوفرة، والكمية التي طلبتها يمكن توفيرها.\n- السعر: 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا شامل ضريبة القيمة المضافة 5%.\n- التوصيل مجاني.\n\nيمكنك الدفع بالبطاقة أو Apple Pay."
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math20-noemirate-cod-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: no \"which emirate?\" when the answer does not depend on it (COD over 1,000)",
+   "messages": [
+    "أبي 3 سماعات لاسلكية. أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "السماعات اللاسلكية (Wireless earbuds) متوفرة، والكمية التي طلبتها يمكن توفيرها. السعر 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا شاملًا ضريبة القيمة المضافة 5%. التوصيل مجاني.\n\nالدفع كاش عند الاستلام غير متاح، لأن الإجمالي أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1022,
+      "output_tokens": 392,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 2
+     },
+     "guards": [
+      "quantity_filter"
+     ],
+     "guardDetails": [
+      "quantity_filter: 1 change(s): supply number cut / shortfall sentence (decision 39)",
+      "original: السماعات اللاسلكية (Wireless earbuds) متوفرة، والكمية التي طلبتها (3 قطع) يمكن توفيرها. السعر 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا شاملًا ضريبة القيمة المضافة 5%. التوصيل مجاني.\n\nالدفع كاش عند الاستلام غير متاح، لأن الإجمالي أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.",
+      "final: السماعات اللاسلكية (Wireless earbuds) متوفرة، والكمية التي طلبتها يمكن توفيرها. السعر 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا شاملًا ضريبة القيمة المضافة 5%. التوصيل مجاني.\n\nالدفع كاش عند الاستلام غير متاح، لأن الإجمالي أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay."
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math21-cash-3earbuds-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: COD / delivery rule must be stated (filter-deletion guard)",
+   "messages": [
+    "أقدر أدفع كاش لـ 3 سماعات لاسلكية إلى دبي؟"
+   ],
+   "turns": [
+    {
+     "reply": "لا يمكن الدفع كاش عند الاستلام لهذا الطلب، لأن الإجمالي 1,047 درهم، وهو أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nالسماعات اللاسلكية متوفرة، والكمية التي طلبتها يمكن توفيرها. التوصيل إلى دبي مجاني.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1138,
+      "output_tokens": 319,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 2
+     },
+     "guards": [
+      "quantity_filter"
+     ],
+     "guardDetails": [
+      "quantity_filter: 1 change(s): supply number cut / shortfall sentence (decision 39)",
+      "original: لا يمكن الدفع كاش عند الاستلام لهذا الطلب، لأن الإجمالي 1,047 درهم، وهو أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nالسماعات اللاسلكية متوفرة، والكمية التي طلبتها (3 قطع) يمكن توفيرها. التوصيل إلى دبي مجاني.",
+      "final: لا يمكن الدفع كاش عند الاستلام لهذا الطلب، لأن الإجمالي 1,047 درهم، وهو أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nالسماعات اللاسلكية متوفرة، والكمية التي طلبتها يمكن توفيرها. التوصيل إلى دبي مجاني."
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math21-cash-3earbuds-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: COD / delivery rule must be stated (filter-deletion guard)",
+   "messages": [
+    "أقدر أدفع كاش لـ 3 سماعات لاسلكية إلى دبي؟"
+   ],
+   "turns": [
+    {
+     "reply": "الدفع كاش عند الاستلام غير متاح لهذا الطلب، لأن الإجمالي 1,047 درهم، وهو أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nالسماعات اللاسلكية (Wireless earbuds) متوفرة في المخزون، والكمية التي طلبتها يمكن توفيرها. السعر 349 درهمًا للقطعة، والتوصيل إلى دبي مجاني.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1138,
+      "output_tokens": 351,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 14032,
+      "api_calls": 2
+     },
+     "guards": [
+      "quantity_filter"
+     ],
+     "guardDetails": [
+      "quantity_filter: 1 change(s): supply number cut / shortfall sentence (decision 39)",
+      "original: الدفع كاش عند الاستلام غير متاح لهذا الطلب، لأن الإجمالي 1,047 درهم، وهو أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nالسماعات اللاسلكية (Wireless earbuds) متوفرة في المخزون، والكمية التي طلبتها (3 قطع) يمكن توفيرها. السعر 349 درهمًا للقطعة، والتوصيل إلى دبي مجاني.",
+      "final: الدفع كاش عند الاستلام غير متاح لهذا الطلب، لأن الإجمالي 1,047 درهم، وهو أكثر من 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n\nالسماعات اللاسلكية (Wireless earbuds) متوفرة في المخزون، والكمية التي طلبتها يمكن توفيرها. السعر 349 درهمًا للقطعة، والتوصيل إلى دبي مجاني."
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math21-cash-3earbuds-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: COD / delivery rule must be stated (filter-deletion guard)",
+   "messages": [
+    "أقدر أدفع كاش لـ 3 سماعات لاسلكية إلى دبي؟"
+   ],
+   "turns": [
+    {
+     "reply": "الجواب يعتمد على نوع السماعات، فالمتجر يبيع نوعين:\n\n- **Wireless earbuds (سماعات الأذن اللاسلكية):** 3 قطع بسعر 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا مع توصيل مجاني إلى دبي. الدفع كاشًا عند الاستلام غير متاح لأن الإجمالي يتجاوز 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n- **Over-ear headphones (سماعات الرأس):** 3 قطع بسعر 299 درهمًا للقطعة، والإجمالي 897 درهمًا مع توصيل مجاني إلى دبي. الدفع كاشًا عند الاستلام متاح.\n\nالكمية المطلوبة يمكن توفيرها من النوعين، وكلاهما متوفر حاليًا. الحد الأقصى للكاش هو 1,000 درهم، وهو المبلغ الكامل الذي يحصّله المندوب شاملًا رسوم التوصيل.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات لاسلكية",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "wireless headphones",
+          "quantity": 3
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery"
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "Wireless earbuds",
+          "quantity": 3
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Over-ear headphones",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "Over-ear headphones",
+          "quantity": 3
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 9830,
+      "output_tokens": 1254,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 28064,
+      "api_calls": 4
+     },
+     "guards": [
+      "quantity_filter"
+     ],
+     "guardDetails": [
+      "quantity_filter: 1 change(s): supply number cut / shortfall sentence (decision 39)",
+      "original: الجواب يعتمد على نوع السماعات، فالمتجر يبيع نوعين:\n\n- **Wireless earbuds (سماعات الأذن اللاسلكية):** 3 قطع بسعر 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا مع توصيل مجاني إلى دبي. الدفع كاشًا عند الاستلام غير متاح لأن الإجمالي يتجاوز 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n- **Over-ear headphones (سماعات الرأس):** 3 قطع بسعر 299 درهمًا للقطعة، والإجمالي 897 درهمًا مع توصيل مجاني إلى دبي. الدفع كاشًا عند الاستلام متاح.\n\nالكمية المطلوبة (3 قطع) يمكن توفيرها من النوعين، وكلاهما متوفر حاليًا. الحد الأقصى للكاش هو 1,000 درهم، وهو المبلغ الكامل الذي يحصّله المندوب شاملًا رسوم التوصيل.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.",
+      "final: الجواب يعتمد على نوع السماعات، فالمتجر يبيع نوعين:\n\n- **Wireless earbuds (سماعات الأذن اللاسلكية):** 3 قطع بسعر 349 درهمًا للقطعة، والإجمالي 1,047 درهمًا مع توصيل مجاني إلى دبي. الدفع كاشًا عند الاستلام غير متاح لأن الإجمالي يتجاوز 1,000 درهم. يمكنك الدفع بالبطاقة أو Apple Pay.\n- **Over-ear headphones (سماعات الرأس):** 3 قطع بسعر 299 درهمًا للقطعة، والإجمالي 897 درهمًا مع توصيل مجاني إلى دبي. الدفع كاشًا عند الاستلام متاح.\n\nالكمية المطلوبة يمكن توفيرها من النوعين، وكلاهما متوفر حاليًا. الحد الأقصى للكاش هو 1,000 درهم، وهو المبلغ الكامل الذي يحصّله المندوب شاملًا رسوم التوصيل.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا."
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  }
+ ]
+}

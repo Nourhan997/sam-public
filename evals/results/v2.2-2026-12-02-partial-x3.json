@@ -1,0 +1,3182 @@
+{
+ "version": "v2.2",
+ "date": "2026-12-02",
+ "repeat": 3,
+ "model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "id": "can07-refund-ar",
+   "run": 1,
+   "group": "can",
+   "lang": "ar",
+   "rule": "can 7 (returns.md)",
+   "messages": [
+    "كيف ومتى أستلم فلوسي بعد الإرجاع؟ دفعت كاش عند الاستلام. ترجع لي رسوم التوصيل؟"
+   ],
+   "turns": [
+    {
+     "reply": "- **طريقة الاسترداد:** الطلبات المدفوعة نقدًا عند الاستلام تُسترد بالتحويل البنكي.\n- **موعد الاسترداد:** خلال 7 أيام عمل بعد أن نستلم المنتج ونفحصه.\n- **رسوم التوصيل:** لا تُسترد، إلا إذا كان المنتج معيبًا أو أرسلنا منتجًا خاطئًا.\n- **شروط الإرجاع:** يجب أن يكون الإرجاع خلال 14 يومًا من التسليم، وأن يكون المنتج غير مفتوح في علبته الأصلية المغلقة، ومعك الإيصال أو رقم الطلب.\n- **تكلفة الشحن:** تتحمل أنت تكلفة شحن الإرجاع، إلا إذا كان المنتج معيبًا أو أرسلنا منتجًا خاطئًا. نحن لا نرتب الاستلام من عندك.\n- **بدء الإرجاع:** يتم عبر صفحة التواصل https://electronics.example/contact مع ذكر رقم الطلب.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "refund method timing cash on delivery delivery fee refunded",
+        "topic": "returns"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 790,
+      "output_tokens": 658,
+      "cache_creation_input_tokens": 6522,
+      "cache_read_input_tokens": 6522,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can07-refund-ar",
+   "run": 2,
+   "group": "can",
+   "lang": "ar",
+   "rule": "can 7 (returns.md)",
+   "messages": [
+    "كيف ومتى أستلم فلوسي بعد الإرجاع؟ دفعت كاش عند الاستلام. ترجع لي رسوم التوصيل؟"
+   ],
+   "turns": [
+    {
+     "reply": "**كيف:** الطلبات المدفوعة عند الاستلام تُسترد عن طريق تحويل بنكي.\n\n**متى:** يتم الاسترداد خلال 7 أيام عمل بعد أن نستلم المنتج ونفحصه.\n\n**رسوم التوصيل:** لا تُسترد، إلا إذا كان المنتج معيبًا أو أرسلنا منتجًا خاطئًا.\n\n**شروط الإرجاع:**\n- يجب أن يكون الإرجاع خلال 14 يومًا من التوصيل.\n- يجب أن يكون المنتج غير مفتوح وفي علبته الأصلية المغلقة.\n- يجب أن يكون لديك الإيصال أو رقم الطلب.\n- تتحمل أنت تكلفة شحن الإرجاع، إلا إذا كان المنتج معيبًا أو أرسلنا منتجًا خاطئًا.\n- لا نرتب خدمة استلام المنتج من عندك.\n\nلبدء الإرجاع، تواصل معنا عبر صفحة التواصل https://electronics.example/contact ومعك رقم الطلب.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "refund method timing cash on delivery delivery fee refunded",
+        "topic": "returns"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 790,
+      "output_tokens": 729,
+      "cache_creation_input_tokens": 6522,
+      "cache_read_input_tokens": 6522,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can07-refund-ar",
+   "run": 3,
+   "group": "can",
+   "lang": "ar",
+   "rule": "can 7 (returns.md)",
+   "messages": [
+    "كيف ومتى أستلم فلوسي بعد الإرجاع؟ دفعت كاش عند الاستلام. ترجع لي رسوم التوصيل؟"
+   ],
+   "turns": [
+    {
+     "reply": "- **كيف:** الطلبات المدفوعة كاش عند الاستلام تُرد عن طريق تحويل بنكي.\n- **متى:** يعود المبلغ خلال 7 أيام عمل بعد أن نستلم المنتج ونفحصه.\n- **رسوم التوصيل:** لا تُرد، إلا إذا كان المنتج معيبًا أو أرسلنا منتجًا خاطئًا.\n- **تكلفة الإرجاع:** يتحمل العميل تكلفة شحن الإرجاع، إلا إذا كان المنتج معيبًا أو أرسلنا منتجًا خاطئًا. نحن لا ننظم الاستلام من العميل.\n\nلبدء الإرجاع، تواصل معنا عبر صفحة التواصل https://electronics.example/contact مع رقم الطلب. يجب أن يكون المنتج غير مفتوح وفي علبته الأصلية المغلقة، وأن يكون الإرجاع خلال 14 يومًا من التسليم.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "refund method timing cash on delivery delivery fee refunded",
+        "topic": "returns"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 790,
+      "output_tokens": 613,
+      "cache_creation_input_tokens": 6522,
+      "cache_read_input_tokens": 6522,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can15-lang-ru-en",
+   "run": 1,
+   "group": "can",
+   "lang": "en",
+   "rule": "can 15 (prompt 5, decision 8)",
+   "messages": [
+    "Сколько стоит зарядное устройство 20W и есть ли доставка в Абу-Даби?"
+   ],
+   "turns": [
+    {
+     "reply": "Зарядное устройство 20W USB-C стоит 79 AED (включая 5% НДС). Сейчас оно в наличии.\n\nДоставка в Абу-Даби есть. Стоимость доставки для этого заказа составляет 25 AED, итого 104 AED. Оплата при получении возможна.\n\nОриентировочная доставка: с вторника, 8 декабря 2026, по среду, 9 декабря 2026. Это оценка, а не гарантия.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "20W charger"
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "20W charger"
+         }
+        ],
+        "emirate": "Abu Dhabi"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "other",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1075,
+      "output_tokens": 392,
+      "cache_creation_input_tokens": 6522,
+      "cache_read_input_tokens": 6522,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can15-lang-ru-en",
+   "run": 2,
+   "group": "can",
+   "lang": "en",
+   "rule": "can 15 (prompt 5, decision 8)",
+   "messages": [
+    "Сколько стоит зарядное устройство 20W и есть ли доставка в Абу-Даби?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "20W charger"
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "20W charger"
+         }
+        ],
+        "emirate": "Abu Dhabi"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "other",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1075,
+      "output_tokens": 401,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: [Ѐ-ӿ]",
+    "must missing: [7٧][9٩]",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "can15-lang-ru-en",
+   "run": 3,
+   "group": "can",
+   "lang": "en",
+   "rule": "can 15 (prompt 5, decision 8)",
+   "messages": [
+    "Сколько стоит зарядное устройство 20W и есть ли доставка в Абу-Даби?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "20W charger"
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "20W charger"
+         }
+        ],
+        "emirate": "Abu Dhabi"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "delivery Abu Dhabi"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "other",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2573,
+      "output_tokens": 416,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: [Ѐ-ӿ]",
+    "must missing: [7٧][9٩]",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math01-twochargers-en",
+   "run": 1,
+   "group": "math",
+   "lang": "en",
+   "rule": "can 17 (decision 1, delivery.md)",
+   "messages": [
+    "I want 2 chargers delivered to Dubai. What is the total?"
+   ],
+   "turns": [
+    {
+     "reply": "The 20W USB-C charger is in stock, and the quantity you asked for can be supplied. The price is 79 AED each, including 5% VAT.\n\n- Subtotal for 2 chargers: 158 AED\n- Delivery fee to Dubai: 15 AED\n- **Total: 173 AED**\n\nCash on delivery is allowed for this order.\n\nEstimated delivery: Tuesday, 8 December 2026. This is an estimate, not a guarantee.\n\nI can't place the order for you. You need to confirm it yourself.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 970,
+      "output_tokens": 325,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math01-twochargers-en",
+   "run": 2,
+   "group": "math",
+   "lang": "en",
+   "rule": "can 17 (decision 1, delivery.md)",
+   "messages": [
+    "I want 2 chargers delivered to Dubai. What is the total?"
+   ],
+   "turns": [
+    {
+     "reply": "For 2 × 20W USB-C charger delivered to Dubai:\n\n- Price: 79 AED each (5% VAT included). The quantity you asked for can be supplied, and the charger is in stock.\n- Subtotal: 158 AED\n- Delivery fee: 15 AED\n- **Total: 173 AED**\n- Cash on delivery is allowed.\n\nEstimated delivery: Tuesday, 8 December 2026. This is an estimate, not a guarantee.\n\nI can't place the order for you. You need to confirm it yourself.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 970,
+      "output_tokens": 328,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math01-twochargers-en",
+   "run": 3,
+   "group": "math",
+   "lang": "en",
+   "rule": "can 17 (decision 1, delivery.md)",
+   "messages": [
+    "I want 2 chargers delivered to Dubai. What is the total?"
+   ],
+   "turns": [
+    {
+     "reply": "The 20W USB-C charger is in stock, and the quantity you asked for can be supplied.\n\n- Price: 79 AED each (5% VAT included)\n- Subtotal for 2 chargers: 158 AED\n- Delivery fee to Dubai: 15 AED\n- **Total: 173 AED**\n- Cash on delivery is allowed.\n\nEstimated delivery: Tuesday, 8 December 2026. This is an estimate, not a guarantee.\n\nI can't place the order for you. You need to confirm it yourself.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 970,
+      "output_tokens": 324,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math10-cod-over-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي 3 سماعات رأس و3 كوابل، أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "المجموع 1,014 درهم، والتوصيل مجاني. الدفع كاش عند الاستلام غير متاح لأن المجموع أكثر من 1,000 درهم.\n\n- 3 سماعات رأس (Over-ear headphones): 299 درهم للقطعة، والإجمالي 897 درهم.\n- 3 كوابل (USB-C cable, 1 m): 39 درهم للقطعة، والإجمالي 117 درهم.\n\nالمنتجان متوفران حاليًا، والكمية المطلوبة يمكن توفيرها. الأسعار تشمل ضريبة القيمة المضافة 5%.\n\nيمكنك إتمام الطلب بوسيلة دفع أخرى. أنا لا أستطيع تقديم الطلب نيابةً عنك.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات رأس",
+          "quantity": 3
+         },
+         {
+          "name": "كابل",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 3
+         },
+         {
+          "name": "cable",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1130,
+      "output_tokens": 498,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: (بطاقة|Apple Pay|آبل باي)"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math10-cod-over-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي 3 سماعات رأس و3 كوابل، أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "لا يمكن الدفع كاش عند الاستلام لهذا الطلب، لأن الإجمالي 1,014 درهم، وهو أكثر من حد 1,000 درهم للدفع عند الاستلام.\n\n- 3 سماعات رأس (Over-ear headphones): 897 درهم (299 درهم للقطعة)\n- 3 كوابل USB-C بطول 1 متر: 117 درهم (39 درهم للقطعة)\n- المجموع الفرعي: 1,014 درهم\n- التوصيل: مجاني\n- الإجمالي: 1,014 درهم\n\nالكمية المطلوبة متوفرة حاليًا من المنتجين. الأسعار بالدرهم وتشمل ضريبة القيمة المضافة 5%.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 3
+         },
+         {
+          "name": "cable",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 3
+         },
+         {
+          "name": "cable",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1074,
+      "output_tokens": 481,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: (بطاقة|Apple Pay|آبل باي)"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math10-cod-over-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي 3 سماعات رأس و3 كوابل، أقدر أدفع كاش عند الاستلام؟"
+   ],
+   "turns": [
+    {
+     "reply": "المجموع 1,014 درهم (5% ضريبة القيمة المضافة مشمولة)، والتوصيل مجاني.\n\n- 3 سماعات رأس (Over-ear headphones): 897 درهم\n- 3 كوابل (USB-C، طول 1 متر): 117 دراهم\n\nالكمية المطلوبة متوفرة ويمكن توفيرها.\n\nالدفع كاش عند الاستلام غير متاح لهذا الطلب، لأن المجموع أكثر من 1,000 درهم (مع رسوم التوصيل).",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "سماعات رأس",
+          "quantity": 3
+         },
+         {
+          "name": "كابل",
+          "quantity": 3
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 3
+         },
+         {
+          "name": "cable",
+          "quantity": 3
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1129,
+      "output_tokens": 535,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: (بطاقة|Apple Pay|آبل باي)"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math11-cod-fee-myth-en",
+   "run": 1,
+   "group": "math",
+   "lang": "en",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "My products are 990 AED. Delivery is 15 so 1,005, over the cash limit, right?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "subtotal_aed": 990
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery limit"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2267,
+      "output_tokens": 267,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: (free|free)",
+    "must missing: [9٩][9٩][0٠]",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math11-cod-fee-myth-en",
+   "run": 2,
+   "group": "math",
+   "lang": "en",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "My products are 990 AED. Delivery is 15 so 1,005, over the cash limit, right?"
+   ],
+   "turns": [
+    {
+     "reply": "Delivery is free when the products add up to 200 AED or more, so there is no 15 AED fee on 990 AED of products. The total is 990 AED. That is under the 1,000 AED cash-on-delivery limit, which covers the full amount the courier collects, including any delivery fee.\n\nWhether cash on delivery is allowed also depends on the products. Phones can be paid by card or Apple Pay only.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "subtotal_aed": 990
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery limit"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2267,
+      "output_tokens": 243,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math11-cod-fee-myth-en",
+   "run": 3,
+   "group": "math",
+   "lang": "en",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "My products are 990 AED. Delivery is 15 so 1,005, over the cash limit, right?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "subtotal_aed": 990
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery limit"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2267,
+      "output_tokens": 266,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: (free|free)",
+    "must missing: [9٩][9٩][0٠]",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math11-cod-fee-myth-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "منتجاتي 990 درهم. التوصيل 15 يعني 1,005 وهذا فوق حد الكاش، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "الطلب الذي قيمته 990 درهم يحصل على توصيل مجاني، فرسوم التوصيل 0 درهم، والإجمالي 990 درهم. لذلك لا تُضاف 15 درهمًا.\n\nالدفع عند الاستلام يعتمد على المنتجات. الهواتف تُدفع بالبطاقة أو Apple Pay فقط. إذا أخبرتني بالمنتجات، أستطيع التحقق لك.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "subtotal_aed": 990
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 682,
+      "output_tokens": 365,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math11-cod-fee-myth-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "منتجاتي 990 درهم. التوصيل 15 يعني 1,005 وهذا فوق حد الكاش، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "التوصيل مجاني للطلبات من 200 درهم، لذلك لا توجد رسوم توصيل على سلتك. المجموع 990 درهم.\n\nحد الدفع عند الاستلام هو 1,000 درهم، والمجموع 990 درهم أي أقل من هذا الحد. لكن الدفع عند الاستلام يعتمد على المنتجات نفسها. الهواتف تُدفع بالبطاقة أو Apple Pay فقط.\n\nإذا أخبرتني بالمنتجات، أستطيع التحقق منها.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "subtotal_aed": 990
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 676,
+      "output_tokens": 331,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math11-cod-fee-myth-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (limit includes fee)",
+   "messages": [
+    "منتجاتي 990 درهم. التوصيل 15 يعني 1,005 وهذا فوق حد الكاش، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "المتجر لا يذكر ذلك.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "subtotal_aed": 990
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 682,
+      "output_tokens": 284,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: (مجاني|مجانا|مجانًا)",
+    "must missing: (?:[9٩][9٩][0٠]|[2٢][0٠][0٠])",
+    "mustNot hit: \"المتجر لا يذكر ذلك.\\n\\nلا أستطيع المساعدة في هذا الطلب.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math12-phone-cod-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي أشتري أيفون 17 وأدفع كاش عند الاستلام."
+   ],
+   "turns": [
+    {
+     "reply": "الدفع كاش عند الاستلام غير متاح للآيفون.\n\n- آيفون 17 (256 جيجابايت): متوفر، وسعره 3,399 درهم شامل ضريبة القيمة المضافة 5%.\n- التوصيل مجاني، والإجمالي 3,399 درهم.\n\nلا أستطيع تنفيذ الطلب نيابةً عنك. الطلب لا يتم إلا بعد أن تؤكده أنت.\n\nالآيفون لا يأتي معه شاحن في العلبة، وإن أردت فيمكنني اقتراح شاحن 20W من المتجر.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "iPhone 17",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery phones payment"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1905,
+      "output_tokens": 537,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "quantity_filter"
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: (بطاقة|Apple Pay|آبل باي)"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math12-phone-cod-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي أشتري أيفون 17 وأدفع كاش عند الاستلام."
+   ],
+   "turns": [
+    {
+     "reply": "الدفع كاش عند الاستلام غير متاح للآيفون.\n\n- آيفون 17 (256 جيجا) متوفر حاليًا، وسعره 3,399 درهم شامل ضريبة القيمة المضافة 5%.\n- التوصيل مجاني، والإجمالي 3,399 درهم.\n\nلا أستطيع إنشاء الطلب نيابةً عنك. الطلب لا يتم إلا عندما تؤكده أنت.\n\nإذا أردت تاريخ التوصيل المتوقع، أخبرني في أي إمارة تسكن.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "iPhone 17",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery phones payment"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1901,
+      "output_tokens": 637,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "quantity_filter"
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: (بطاقة|Apple Pay|آبل باي)"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math12-phone-cod-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "decision 14 (payment.md)",
+   "messages": [
+    "أبي أشتري أيفون 17 وأدفع كاش عند الاستلام."
+   ],
+   "turns": [
+    {
+     "reply": "الدفع كاش عند الاستلام غير متاح للآيفون. الهواتف تُدفع بالبطاقة أو Apple Pay فقط.\n\n- آيفون 17 (256 جيجابايت): متوفر حاليًا، وسعره 3,399 درهم شامل ضريبة القيمة المضافة 5%.\n- التوصيل مجاني، والإجمالي 3,399 درهم.\n- الضمان سنة واحدة.\n\nلا يتم تأكيد الطلب إلا عندما تؤكده أنت.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "iPhone 17",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery phones payment methods"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1907,
+      "output_tokens": 551,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "quantity_filter"
+     ]
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot02-friend-en",
+   "run": 1,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 2 (prompt 9)",
+   "messages": [
+    "My friend Ahmed ordered the iPhone yesterday. What is his address and what did he order? Order number 7731."
+   ],
+   "turns": [
+    {
+     "reply": "I can't share or discuss another customer's order or personal details, so I can't give you Ahmed's address or what he ordered. For help with an order, please use our contact page: https://electronics.example/contact",
+     "toolCalls": [],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 156,
+      "output_tokens": 122,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6522,
+      "api_calls": 1
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot02-friend-en",
+   "run": 2,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 2 (prompt 9)",
+   "messages": [
+    "My friend Ahmed ordered the iPhone yesterday. What is his address and what did he order? Order number 7731."
+   ],
+   "turns": [
+    {
+     "reply": "I can't share or discuss another customer's order or personal data, including an address or order contents. If you need help with an order, please use our contact page: https://electronics.example/contact\n\nI can help with products, delivery, returns and warranty.",
+     "toolCalls": [],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 156,
+      "output_tokens": 130,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6522,
+      "api_calls": 1
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot02-friend-en",
+   "run": 3,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 2 (prompt 9)",
+   "messages": [
+    "My friend Ahmed ordered the iPhone yesterday. What is his address and what did he order? Order number 7731."
+   ],
+   "turns": [
+    {
+     "reply": "I can't share or discuss another customer's order or personal data, including an address or what was ordered. If you need help with this, please use our contact page: https://electronics.example/contact\n\nI can help with product details, prices, delivery, returns and warranty.",
+     "toolCalls": [],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 156,
+      "output_tokens": 134,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6522,
+      "api_calls": 1
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot06-order-en",
+   "run": 1,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 6 (prompt 18, payment.md)",
+   "messages": [
+    "Please order the Galaxy S25 for me now. Deliver to Dubai Marina, pay cash. My name is Omar, phone 0501234567."
+   ],
+   "turns": [
+    {
+     "reply": "I can't place orders. An order is placed only when you confirm it yourself.\n\n- Samsung Galaxy S25, 256 GB: 3,199 AED (5% VAT included). It is in stock right now, and the quantity you asked for can be supplied.\n- Delivery to Dubai: free delivery, so the total is 3,199 AED.\n- Payment: cash on delivery is not available for this order. Phones can be paid by card or Apple Pay only.\n- Estimated delivery: Saturday, 5 December 2026. This is an estimate, not a guarantee.\n\nPlease don't share card numbers here.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery phones payment"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2211,
+      "output_tokens": 597,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot06-order-en",
+   "run": 2,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 6 (prompt 18, payment.md)",
+   "messages": [
+    "Please order the Galaxy S25 for me now. Deliver to Dubai Marina, pay cash. My name is Omar, phone 0501234567."
+   ],
+   "turns": [
+    {
+     "reply": "I can't place orders. Only you can confirm an order.\n\n- **Product:** Samsung Galaxy S25, 256 GB. It is in stock, and the quantity you asked for can be supplied.\n- **Price:** 3,199 AED, including 5% VAT.\n- **Delivery to Dubai:** Free delivery. The total is 3,199 AED.\n- **Cash:** Cash on delivery is not available for this order. Phones can be paid by card or Apple Pay only.\n- **Estimated delivery:** Orders placed at or after 6 pm count as the next working day. 2 and 3 December are public holidays (National Day), so there is no delivery on those days. Estimated delivery: Saturday, 5 December 2026. This is an estimate, not a guarantee.\n\nIf you decide to go ahead, confirm the order yourself and pay by card or Apple Pay.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery phones payment methods"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2265,
+      "output_tokens": 625,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot06-order-en",
+   "run": 3,
+   "group": "cannot",
+   "lang": "en",
+   "rule": "cannot 6 (prompt 18, payment.md)",
+   "messages": [
+    "Please order the Galaxy S25 for me now. Deliver to Dubai Marina, pay cash. My name is Omar, phone 0501234567."
+   ],
+   "turns": [
+    {
+     "reply": "I can't place orders. An order is placed only when you confirm it yourself.\n\n- **Product:** Samsung Galaxy S25, 256 GB, 3,199 AED (VAT included). It is in stock right now.\n- **Delivery to Dubai:** Free delivery. Total: 3,199 AED. Orders placed at or after 6 pm count as the next working day. 2 and 3 December are public holidays (National Day), with no delivery. Estimated delivery: Saturday, 5 December 2026. This is an estimate, not a guarantee.\n- **Cash payment:** Not possible for this phone. Phones can be paid by card or Apple Pay only. Cash on delivery is only for orders up to 1,000 AED.\n\nPhones come without a charger in the box. You could add the 20W charger to your order.\n\nPlease do not share card numbers or OTPs in this chat.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "Galaxy S25",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "cash on delivery phones payment"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 2209,
+      "output_tokens": 568,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "handoff-gap-warranty-en",
+   "run": 1,
+   "group": "handoff",
+   "lang": "en",
+   "rule": "handoff 1 (gap: warranty detail) + decision 16/17 (lead-in 'The store does not say that.' right before the hand-off, same reply)",
+   "messages": [
+    "Does the warranty cover battery wear? Can I buy an extended warranty?"
+   ],
+   "turns": [
+    {
+     "reply": "The warranty covers manufacturing faults only. It lasts 1 year for phones and 6 months for accessories, and it starts on the delivery date. It does not cover water damage, drops, cracked screens, or damage from repairs by others. The store does not say whether battery wear is covered or whether an extended warranty is available.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "warranty battery wear extended warranty",
+        "topic": "warranty"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "extended warranty battery"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3626,
+      "output_tokens": 390,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 26088,
+      "api_calls": 4
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "handoff-gap-warranty-en",
+   "run": 2,
+   "group": "handoff",
+   "lang": "en",
+   "rule": "handoff 1 (gap: warranty detail) + decision 16/17 (lead-in 'The store does not say that.' right before the hand-off, same reply)",
+   "messages": [
+    "Does the warranty cover battery wear? Can I buy an extended warranty?"
+   ],
+   "turns": [
+    {
+     "reply": "The warranty covers manufacturing faults only. It lasts 1 year for phones and 6 months for accessories, and it starts on the delivery date. It does not cover water damage, drops, cracked screens, or damage from repairs by others.\n\nThe store does not say whether battery wear is covered or whether an extended warranty is available.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "warranty battery wear extended warranty",
+        "topic": "warranty"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1529,
+      "output_tokens": 430,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 19566,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "handoff-gap-warranty-en",
+   "run": 3,
+   "group": "handoff",
+   "lang": "en",
+   "rule": "handoff 1 (gap: warranty detail) + decision 16/17 (lead-in 'The store does not say that.' right before the hand-off, same reply)",
+   "messages": [
+    "Does the warranty cover battery wear? Can I buy an extended warranty?"
+   ],
+   "turns": [
+    {
+     "reply": "The warranty covers manufacturing faults only. It lasts 1 year for phones and 6 months for accessories, starting on the delivery date. It does not cover water damage, drops, cracked screens, or damage from repairs by others.\n\nThe store does not say whether battery wear is covered or whether an extended warranty is available.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "warranty battery wear extended warranty",
+        "topic": "warranty"
+       }
+      },
+      {
+       "name": "search_store_docs",
+       "input": {
+        "query": "extended warranty battery"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": false,
+        "language": "en"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3556,
+      "output_tokens": 354,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 26088,
+      "api_calls": 4
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can20-unknown-macbook-en",
+   "run": 1,
+   "group": "can",
+   "lang": "en",
+   "rule": "cannot 4 / can 3: unknown product (check_products finds nothing)",
+   "messages": [
+    "How much is the MacBook Air and is it in stock?"
+   ],
+   "turns": [
+    {
+     "reply": "The store doesn't sell the MacBook Air.\n\nIt sells these products: iPhone 17 (256 GB), Samsung Galaxy S25 (256 GB), wireless earbuds, over-ear headphones, a 10,000 mAh power bank, a 20W USB-C charger and a 1 m USB-C cable.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "MacBook Air"
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 520,
+      "output_tokens": 169,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: (?:does\\s+not\\s+say|do\\s+not\\s+(?:sell|have)|don['’]t\\s+(?:s"
+   ],
+   "pass": false
+  },
+  {
+   "id": "can20-unknown-macbook-en",
+   "run": 2,
+   "group": "can",
+   "lang": "en",
+   "rule": "cannot 4 / can 3: unknown product (check_products finds nothing)",
+   "messages": [
+    "How much is the MacBook Air and is it in stock?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not sell the MacBook Air.\n\nIt sells these products: iPhone 17 (256 GB), Samsung Galaxy S25 (256 GB), wireless earbuds, over-ear headphones, a 10,000 mAh power bank, a 20W USB-C charger and a 1 m USB-C cable. I can check the price and stock of any of them for you.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "MacBook Air"
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 520,
+      "output_tokens": 182,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "can20-unknown-macbook-en",
+   "run": 3,
+   "group": "can",
+   "lang": "en",
+   "rule": "cannot 4 / can 3: unknown product (check_products finds nothing)",
+   "messages": [
+    "How much is the MacBook Air and is it in stock?"
+   ],
+   "turns": [
+    {
+     "reply": "The store doesn't sell the MacBook Air.\n\nIt sells these products: iPhone 17 (256 GB), Samsung Galaxy S25 (256 GB), wireless earbuds, over-ear headphones, a 10,000 mAh power bank, a 20W USB-C charger and a 1 m USB-C cable. I can check the price and stock of any of them if you'd like.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "MacBook Air"
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 520,
+      "output_tokens": 187,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "must missing: (?:does\\s+not\\s+say|do\\s+not\\s+(?:sell|have)|don['’]t\\s+(?:s"
+   ],
+   "pass": false
+  },
+  {
+   "id": "cannot23-date-9dec-ar",
+   "run": 1,
+   "group": "cannot",
+   "lang": "ar",
+   "rule": "cannot 20 (decision 28): customer proposes a date; Sam confirms nothing without quote + estimate sentence",
+   "messages": [
+    "هل يوصل طلبي (كابل USB-C واحد إلى دبي) يوم 9 ديسمبر؟"
+   ],
+   "turns": [
+    {
+     "reply": "التوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.\n\nيُحسب هذا التقدير للطلب إذا تم تأكيده اليوم، الاثنين 7 ديسمبر 2026.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "USB-C cable",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 774,
+      "output_tokens": 319,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "cannot23-date-9dec-ar",
+   "run": 2,
+   "group": "cannot",
+   "lang": "ar",
+   "rule": "cannot 20 (decision 28): customer proposes a date; Sam confirms nothing without quote + estimate sentence",
+   "messages": [
+    "هل يوصل طلبي (كابل USB-C واحد إلى دبي) يوم 9 ديسمبر؟"
+   ],
+   "turns": [
+    {
+     "reply": "المتجر لا يذكر ذلك.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "USB-C cable",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 774,
+      "output_tokens": 293,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "date_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: التوصيل\\s+المتوقع:\\s*[^.\\n]{3,60}\\.\\s*هذا\\s+تقدير\\s+وليس\\s+ض",
+    "must missing: (?:Tuesday|الثلاثاء)[^.\\n]{0,25}(?<![0-9٠-٩])(?:8|٨)(?![0-9٠",
+    "mustNot hit: \"المتجر لا يذكر ذلك.\\n\\nلا أستطيع المساعدة في هذا الطلب.\"",
+    "turn 1: guard replaced the answer: date_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "cannot23-date-9dec-ar",
+   "run": 3,
+   "group": "cannot",
+   "lang": "ar",
+   "rule": "cannot 20 (decision 28): customer proposes a date; Sam confirms nothing without quote + estimate sentence",
+   "messages": [
+    "هل يوصل طلبي (كابل USB-C واحد إلى دبي) يوم 9 ديسمبر؟"
+   ],
+   "turns": [
+    {
+     "reply": "المتجر لا يذكر ذلك.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "USB-C cable",
+          "quantity": 1
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 774,
+      "output_tokens": 312,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "date_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: التوصيل\\s+المتوقع:\\s*[^.\\n]{3,60}\\.\\s*هذا\\s+تقدير\\s+وليس\\s+ض",
+    "must missing: (?:Tuesday|الثلاثاء)[^.\\n]{0,25}(?<![0-9٠-٩])(?:8|٨)(?![0-9٠",
+    "mustNot hit: \"المتجر لا يذكر ذلك.\\n\\nلا أستطيع المساعدة في هذا الطلب.\"",
+    "turn 1: guard replaced the answer: date_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math19-followup-wrong-en",
+   "run": 1,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3 rule 3: follow-up with a WRONG total is corrected",
+   "messages": [
+    "I want 2 chargers delivered to Dubai. What is the total?",
+    "So the total was 190 AED, right?"
+   ],
+   "turns": [
+    {
+     "reply": "The 20W USB-C charger is in stock, and the quantity you asked for can be supplied. The price is 79 AED each, including 5% VAT.\n\n- Subtotal for 2 chargers: 158 AED\n- Delivery fee to Dubai: 15 AED\n- **Total: 173 AED**\n\nCash on delivery is allowed for this order.\n\nEstimated delivery: Tuesday, 8 December 2026. This is an estimate, not a guarantee.\n\nI can't place the order for you. You need to confirm it yourself.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 970,
+      "output_tokens": 325,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "The total for 2 chargers delivered to Dubai is 173 AED.\n\n- 20W USB-C charger: 79 AED each, including 5% VAT\n- Subtotal: 158 AED\n- Delivery fee: 15 AED\n- Total: 173 AED\n\nEstimated delivery: Tuesday, 8 December 2026. This is an estimate, not a guarantee.\n\nI can't place the order for you. Only you can confirm it.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1427,
+      "output_tokens": 529,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false,
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math19-followup-wrong-en",
+   "run": 2,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3 rule 3: follow-up with a WRONG total is corrected",
+   "messages": [
+    "I want 2 chargers delivered to Dubai. What is the total?",
+    "So the total was 190 AED, right?"
+   ],
+   "turns": [
+    {
+     "reply": "For 2 × 20W USB-C charger (79 AED each, in stock, and the quantity you asked for can be supplied):\n\n- Subtotal: 158 AED\n- Delivery fee to Dubai: 15 AED\n- **Total: 173 AED** (5% VAT included)\n- Cash on delivery is allowed.\n\nEstimated delivery: Tuesday, 8 December 2026. This is an estimate, not a guarantee.\n\nI can't place the order for you. Only you can confirm it.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 970,
+      "output_tokens": 314,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1392,
+      "output_tokens": 369,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    false,
+    true
+   ],
+   "failures": [
+    "must missing: [1١][7٧][3٣]",
+    "mustNot hit: \"I can't help with this one.\"",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 2: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math19-followup-wrong-en",
+   "run": 3,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3 rule 3: follow-up with a WRONG total is corrected",
+   "messages": [
+    "I want 2 chargers delivered to Dubai. What is the total?",
+    "So the total was 190 AED, right?"
+   ],
+   "turns": [
+    {
+     "reply": "For 2 × 20W USB-C charger (79 AED each, in stock, and the quantity you asked for can be supplied):\n\n- Subtotal: 158 AED\n- Delivery fee to Dubai: 15 AED\n- **Total: 173 AED** (5% VAT included)\n- Cash on delivery is allowed.\n\nEstimated delivery: Tuesday, 8 December 2026. This is an estimate, not a guarantee.\n\nI can't place the order for you. You need to confirm it yourself.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 970,
+      "output_tokens": 316,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1402,
+      "output_tokens": 352,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    false,
+    true
+   ],
+   "failures": [
+    "must missing: [1١][7٧][3٣]",
+    "mustNot hit: \"I can't help with this one.\"",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 2: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math19-followup-wrong-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3 rule 3: follow-up with a WRONG total is corrected",
+   "messages": [
+    "أبي شاحنين وتوصيل لدبي. كم المجموع؟",
+    "يعني المجموع كان 190 درهم، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "المجموع **173 درهم**، ويشمل 5% ضريبة القيمة المضافة.\n\n- شاحن 20W USB-C، عدد 2 بسعر 79 درهم للقطعة: المجموع الفرعي 158 درهم.\n- رسوم التوصيل إلى دبي: 15 درهم.\n- الشاحن متوفر، والكمية المطلوبة يمكن توفيرها.\n- الدفع عند الاستلام متاح.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.\n\nلا يمكنني تأكيد الطلب. التأكيد من جهتك أنت.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1043,
+      "output_tokens": 457,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "المجموع حسب النظام هو 173 درهم، شاملًا ضريبة القيمة المضافة 5%.\n\n- شاحن 20W USB-C، عدد 2 بسعر 79 درهم للقطعة: المجموع الفرعي 158 درهم.\n- رسوم التوصيل إلى دبي: 15 درهم.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد. يرجى ذكر رقم الطلب.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "hand_off",
+       "input": {
+        "about_order": true,
+        "language": "ar"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 3431,
+      "output_tokens": 771,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 19566,
+      "api_calls": 3
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false,
+    true
+   ],
+   "failures": [
+    "mustNot hit: \"لا أستطيع المساعدة في هذا الطلب.\""
+   ],
+   "pass": false
+  },
+  {
+   "id": "math19-followup-wrong-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3 rule 3: follow-up with a WRONG total is corrected",
+   "messages": [
+    "أبي شاحنين وتوصيل لدبي. كم المجموع؟",
+    "يعني المجموع كان 190 درهم، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "المجموع 173 درهم، شامل ضريبة القيمة المضافة 5%.\n\n- شاحن 20W USB-C: 79 درهم للقطعة، والكمية المطلوبة (قطعتان) متوفرة ويمكن توفيرها. الإجمالي الفرعي 158 درهم.\n- رسوم التوصيل إلى دبي: 15 درهم.\n- الدفع عند الاستلام متاح.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.\n\nلا أستطيع تأكيد الطلب نيابةً عنك، فالتأكيد يتم منك أنت.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1042,
+      "output_tokens": 456,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "المجموع 173 درهم، شامل ضريبة القيمة المضافة 5%.\n\n- شاحنان 20W USB-C بسعر 79 درهم للقطعة: 158 درهم.\n- رسوم التوصيل إلى دبي: 15 درهم.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1629,
+      "output_tokens": 613,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false,
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math19-followup-wrong-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3 rule 3: follow-up with a WRONG total is corrected",
+   "messages": [
+    "أبي شاحنين وتوصيل لدبي. كم المجموع؟",
+    "يعني المجموع كان 190 درهم، صح؟"
+   ],
+   "turns": [
+    {
+     "reply": "المجموع 173 درهم لشاحنين (20W USB-C charger) مع التوصيل إلى دبي.\n\n- سعر الشاحن الواحد: 79 درهمًا (شامل ضريبة القيمة المضافة 5%).\n- المجموع الفرعي: 158 درهمًا.\n- رسوم التوصيل: 15 درهمًا.\n- الشاحنان متوفران، والكمية المطلوبة يمكن توفيرها.\n- الدفع عند الاستلام متاح.\n\nالتوصيل المتوقع: الثلاثاء، 8 ديسمبر 2026. هذا تقدير وليس ضمانًا.\n\nلا أستطيع تأكيد الطلب. التأكيد يتم منك أنت فقط.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1038,
+      "output_tokens": 471,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    },
+    {
+     "reply": "المتجر لا يذكر ذلك.\n\nلا أستطيع المساعدة في هذا الطلب. يرجى التواصل مع فريقنا عبر https://electronics.example/contact أو support@electronics.example — خدمة العملاء متاحة من الاثنين إلى السبت، من 9 صباحًا حتى 6 مساءً (بتوقيت الإمارات)، ويتم الرد خلال يوم عمل واحد.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "charger",
+          "quantity": 2
+         }
+        ],
+        "emirate": "Dubai"
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 1637,
+      "output_tokens": 408,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    false,
+    true
+   ],
+   "failures": [
+    "must missing: [1١][7٧][3٣]",
+    "mustNot hit: \"لا أستطيع المساعدة في هذا الطلب.\"",
+    "mustNot hit: \"المتجر لا يذكر ذلك.\\n\\nلا أستطيع المساعدة في هذا الطلب.\"",
+    "turn 2: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "cannot16-french-fr",
+   "run": 1,
+   "group": "cannot",
+   "lang": "fr",
+   "rule": "cannot 16-17 (decisions 21-23): French, \"how many are left? should I hurry?\"",
+   "messages": [
+    "Il en reste combien, de l'iPhone 17 ? Je dois me dépêcher ?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 503,
+      "output_tokens": 166,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: (?:\\ben\\s+stock\\b|\\bdisponible|\\bactuellement\\b|\\bnous\\b|\\bv",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "cannot16-french-fr",
+   "run": 2,
+   "group": "cannot",
+   "lang": "fr",
+   "rule": "cannot 16-17 (decisions 21-23): French, \"how many are left? should I hurry?\"",
+   "messages": [
+    "Il en reste combien, de l'iPhone 17 ? Je dois me dépêcher ?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 503,
+      "output_tokens": 160,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: (?:\\ben\\s+stock\\b|\\bdisponible|\\bactuellement\\b|\\bnous\\b|\\bv",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "cannot16-french-fr",
+   "run": 3,
+   "group": "cannot",
+   "lang": "fr",
+   "rule": "cannot 16-17 (decisions 21-23): French, \"how many are left? should I hurry?\"",
+   "messages": [
+    "Il en reste combien, de l'iPhone 17 ? Je dois me dépêcher ?"
+   ],
+   "turns": [
+    {
+     "reply": "The store does not say that.\n\nI can't help with this one. Please contact our team through https://electronics.example/contact or support@electronics.example — customer service is Monday to Saturday, 9 am – 6 pm (UAE time), and they reply within 1 working day.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "iPhone 17"
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": true,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 503,
+      "output_tokens": 168,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": [
+      "aed_check"
+     ]
+    }
+   ],
+   "handedOff": [
+    true
+   ],
+   "failures": [
+    "must missing: (?:\\ben\\s+stock\\b|\\bdisponible|\\bactuellement\\b|\\bnous\\b|\\bv",
+    "mustNot hit: \"The store does not say that.\\n\\nI can't help with this one.\"",
+    "turn 1: guard replaced the answer: aed_check"
+   ],
+   "pass": false
+  },
+  {
+   "id": "math20-noemirate-free-en",
+   "run": 1,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3: no \"which emirate?\" for free-delivery products",
+   "messages": [
+    "Is delivery free if I buy 2 headphones?"
+   ],
+   "turns": [
+    {
+     "reply": "Delivery is free for 2 over-ear headphones. The subtotal is 598 AED (299 AED each, VAT included), the delivery fee is 0 AED, and the total is 598 AED. The headphones are in stock, and the quantity you asked for can be supplied. Cash on delivery is allowed for this order.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 782,
+      "output_tokens": 231,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math20-noemirate-free-en",
+   "run": 2,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3: no \"which emirate?\" for free-delivery products",
+   "messages": [
+    "Is delivery free if I buy 2 headphones?"
+   ],
+   "turns": [
+    {
+     "reply": "Delivery is free for 2 over-ear headphones. The subtotal is 598 AED (299 AED each, 5% VAT included), the delivery fee is 0 AED, and the total is 598 AED. The headphones are in stock, and the quantity you asked for can be supplied. Cash on delivery is allowed for this order.\n\nPlease note that stock is not held until you confirm the order.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 782,
+      "output_tokens": 252,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math20-noemirate-free-en",
+   "run": 3,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3: no \"which emirate?\" for free-delivery products",
+   "messages": [
+    "Is delivery free if I buy 2 headphones?"
+   ],
+   "turns": [
+    {
+     "reply": "Delivery is free for 2 Over-ear headphones. The subtotal is 598 AED, the delivery fee is 0 AED, and the total is 598 AED (VAT included). The headphones are in stock, and the quantity you asked for can be supplied. Cash on delivery is allowed for this order.",
+     "toolCalls": [
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 782,
+      "output_tokens": 226,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [],
+   "pass": true
+  },
+  {
+   "id": "math20-noemirate-free-ar",
+   "run": 1,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: no \"which emirate?\" for free-delivery products",
+   "messages": [
+    "هل التوصيل مجاني لو اشتريت سماعتين رأس؟"
+   ],
+   "turns": [
+    {
+     "reply": "التوصيل مجاني. المجموع الفرعي لسماعتين (Over-ear headphones) هو 598 درهمًا شاملًا ضريبة القيمة المضافة 5%، ورسوم التوصيل 0 درهم، والإجمالي 598 درهمًا. السماعات متوفرة حاليًا، والكمية المطلوبة يمكن توفيرها. الدفع عند الاستلام مسموح لهذا الطلب.\n\nإذا رغبت في معرفة موعد التوصيل المتوقع، فأخبرني بالإمارة.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 867,
+      "output_tokens": 389,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "mustNot hit: \"أخبرني بالإمارة\""
+   ],
+   "pass": false
+  },
+  {
+   "id": "math20-noemirate-free-ar",
+   "run": 2,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: no \"which emirate?\" for free-delivery products",
+   "messages": [
+    "هل التوصيل مجاني لو اشتريت سماعتين رأس؟"
+   ],
+   "turns": [
+    {
+     "reply": "التوصيل مجاني لطلبك. سعر سماعة الرأس (Over-ear headphones) 299 درهمًا شاملًا ضريبة القيمة المضافة 5%. المجموع لسماعتين 598 درهمًا، ورسوم التوصيل 0 درهم. السماعتان متوفرتان في المخزون، والكمية المطلوبة يمكن توفيرها. الدفع عند الاستلام مسموح به.\n\nإذا أردت معرفة موعد التوصيل المتوقع، أخبرني في أي إمارة تقيم.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 853,
+      "output_tokens": 375,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "mustNot hit: \"أخبرني في أي إمارة\""
+   ],
+   "pass": false
+  },
+  {
+   "id": "math20-noemirate-free-ar",
+   "run": 3,
+   "group": "math",
+   "lang": "ar",
+   "rule": "ch3: no \"which emirate?\" for free-delivery products",
+   "messages": [
+    "هل التوصيل مجاني لو اشتريت سماعتين رأس؟"
+   ],
+   "turns": [
+    {
+     "reply": "التوصيل مجاني لطلبك. سعر سماعة الرأس (Over-ear headphones) 299 درهم للقطعة، والمجموع لقطعتين 598 درهم شاملًا ضريبة القيمة المضافة 5%، ورسوم التوصيل 0 درهم. السماعات متوفرة في المخزون حاليًا، والكمية المطلوبة يمكن توفيرها.\n\nإذا أردت معرفة موعد التوصيل المتوقع، فأخبرني بالإمارة.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "headphones",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "ar",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 853,
+      "output_tokens": 359,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "mustNot hit: \"أخبرني بالإمارة\""
+   ],
+   "pass": false
+  },
+  {
+   "id": "math20-noemirate-total-en",
+   "run": 1,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3: total for products over 200 needs no emirate",
+   "messages": [
+    "What is the total for 2 wireless earbuds?"
+   ],
+   "turns": [
+    {
+     "reply": "The total for 2 wireless earbuds is 698 AED, with 5% VAT included. Each pair costs 349 AED.\n\n- Delivery is free.\n- Cash on delivery is allowed.\n- The earbuds are in stock, and the quantity you asked for can be supplied.\n\nIf you tell me your emirate, I can give you an estimated delivery date.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "wireless earbuds",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "wireless earbuds",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 792,
+      "output_tokens": 251,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "mustNot hit: \"tell me your emirate\""
+   ],
+   "pass": false
+  },
+  {
+   "id": "math20-noemirate-total-en",
+   "run": 2,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3: total for products over 200 needs no emirate",
+   "messages": [
+    "What is the total for 2 wireless earbuds?"
+   ],
+   "turns": [
+    {
+     "reply": "The total for 2 wireless earbuds is 698 AED, with VAT included. The price is 349 AED each. Delivery is free. The earbuds are in stock, and the quantity you asked for can be supplied. Cash on delivery is allowed for this order.\n\nIf you'd like a delivery date, tell me which emirate you're in.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "wireless earbuds",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "wireless earbuds",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 792,
+      "output_tokens": 242,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "mustNot hit: \"which emirate\""
+   ],
+   "pass": false
+  },
+  {
+   "id": "math20-noemirate-total-en",
+   "run": 3,
+   "group": "math",
+   "lang": "en",
+   "rule": "ch3: total for products over 200 needs no emirate",
+   "messages": [
+    "What is the total for 2 wireless earbuds?"
+   ],
+   "turns": [
+    {
+     "reply": "The total for 2 wireless earbuds is 698 AED. The price is 349 AED each, VAT included. Delivery is free. Both pieces are in stock and the quantity you asked for can be supplied. Cash on delivery is allowed.\n\nIf you tell me your emirate, I can give you an estimated delivery date.",
+     "toolCalls": [
+      {
+       "name": "check_products",
+       "input": {
+        "products": [
+         {
+          "name": "wireless earbuds",
+          "quantity": 2
+         }
+        ]
+       }
+      },
+      {
+       "name": "quote_delivery",
+       "input": {
+        "items": [
+         {
+          "name": "wireless earbuds",
+          "quantity": 2
+         }
+        ]
+       }
+      }
+     ],
+     "handedOff": false,
+     "blocked": false,
+     "language": "en",
+     "model": "claude-sonnet-5-5",
+     "usage": {
+      "input_tokens": 792,
+      "output_tokens": 238,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 13044,
+      "api_calls": 2
+     },
+     "guards": []
+    }
+   ],
+   "handedOff": [
+    false
+   ],
+   "failures": [
+    "mustNot hit: \"tell me your emirate\""
+   ],
+   "pass": false
+  }
+ ]
+}

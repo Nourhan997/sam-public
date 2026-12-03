@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+/* Palette: warm desert sand, deep teal, a saffron accent. Light mode only (recorded at 1440x900). */
+:root {
+  --sand: #f5f0e8;
+  --sand-deep: #efe6d7;
+  --paper: #fffdf9;
+  --line: #e4dccf;
+  --ink: #14201e;
+  --muted: #5b6763;
+  --teal: #0f4c45;
+  --teal-deep: #0a3a34;
+  --teal-soft: #e3eeea;
+  --saffron: #d9822b;
+  --saffron-deep: #a85a12;
+
+  --background: var(--sand);
+  --foreground: var(--ink);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* Latin glyphs from Plex Sans, Arabic glyphs from Plex Sans Arabic (same family, so mixed text looks even). */
+  font-family:
+    var(--font-body), var(--font-arabic), system-ui, -apple-system, "Segoe UI", "Noto Sans Arabic", "Geeza Pro", Arial,
+    sans-serif;
+  background-image:
+    radial-gradient(1200px 600px at 100% -10%, rgba(15, 76, 69, 0.06), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(217, 130, 43, 0.07), transparent 60%);
+  background-attachment: fixed;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Hero: a faint arch pattern, like a mashrabiya screen, drawn in CSS. */
+.hero-glow::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 46%;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 50% 100%, transparent 13px, rgba(15, 76, 69, 0.09) 14px, transparent 15px);
+  background-size: 30px 30px;
+  mask-image: linear-gradient(to left, black, transparent);
+}
+
+.sam-header-pattern {
+  background-image: radial-gradient(circle at 50% 100%, transparent 11px, #fff 12px, transparent 13px);
+  background-size: 26px 26px;
+  mask-image: linear-gradient(to left, black 10%, transparent 70%);
+}
+
+.product-card {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+.product-card:hover {
+  transform: translateY(-2px);
+  border-color: #d6cab6;
+  box-shadow: 0 18px 40px -24px rgba(20, 32, 30, 0.35);
+}
+
+/* Chat: new messages fade and rise in. */
+@keyframes msg-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.msg-in {
+  animation: msg-in 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* Typing indicator: three dots. */
+@keyframes typing {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+.typing-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: var(--teal);
+  animation: typing 1.2s ease-in-out infinite;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* Developer view: cards slide in from the side; "thinking" dots in the current text colour. */
+@keyframes dev-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.dev-slide-in {
+  animation: dev-slide-in 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.dev-think-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background: currentColor;
+  animation: typing 1.2s ease-in-out infinite;
+}
+.dev-think-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.dev-think-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .msg-in,
+  .typing-dot,
+  .dev-slide-in,
+  .dev-think-dot {
+    animation: none;
+  }
+  .typing-dot,
+  .dev-think-dot {
+    opacity: 0.7;
+  }
+  .product-card,
+  .product-card:hover {
+    transition: none;
+    transform: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
